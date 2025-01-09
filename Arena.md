@@ -1,5 +1,8 @@
 To load, save and create arenas for your players, you need a custom ArenaProvider and an Arena object.
 First, we create a new Arena object.
+
+## Arena Object
+
 ```php
 <?php
 
@@ -36,6 +39,7 @@ final class MyArena extends Arena {
 }
 ```
 
+## Arena Provider
 To store and load arenas, we have to create a provider now.
 
 ```php
@@ -101,6 +105,8 @@ final class JSONArenaProvider implements IArenaProvider {
     }
 }
 ```
+
+## Registering Provider
 
 To make this work, we have to register the ArenaProvider with the following code inside your `onEnable()`:
 ```php
