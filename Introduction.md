@@ -1,3 +1,5 @@
+## Initialization
+
 To start using this library, you need to initialize it correctly.
 ```php
 <?php
