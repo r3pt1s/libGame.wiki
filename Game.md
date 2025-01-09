@@ -210,6 +210,7 @@ $team = libGame::get()->getTeamManager()->getTeam($name);
 </details>
 
 ### Players & Teams
+<h3>NOTE: There is currently no way to do teams per games, teams are only used globally.</h3>
 <details>
 <summary>Get the Team</summary>
 <br>
