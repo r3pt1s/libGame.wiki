@@ -185,6 +185,7 @@ You can register or unregister a team using the `TeamManager`.
 <details>
 <summary>Registration</summary>
 <br>
+
 ```php
 libGame::get()->getTeamManager()->registerTeam(new Team($name, $maxPlayers, $extraData));
 ```
@@ -193,6 +194,7 @@ libGame::get()->getTeamManager()->registerTeam(new Team($name, $maxPlayers, $ext
 <details>
 <summary>Unregister</summary>
 <br>
+
 ```php
 libGame::get()->getTeamManager()->unregisterTeam($team);
 ```
@@ -201,6 +203,7 @@ libGame::get()->getTeamManager()->unregisterTeam($team);
 <details>
 <summary>Get a Team</summary>
 <br>
+
 ```php
 $team = libGame::get()->getTeamManager()->getTeam($name);
 ```
@@ -210,6 +213,7 @@ $team = libGame::get()->getTeamManager()->getTeam($name);
 <details>
 <summary>Get the Team</summary>
 <br>
+
 ```php
 $team = libGame::get()->getTeamManager()->getTeam($playerObject);
 ```
@@ -218,6 +222,7 @@ $team = libGame::get()->getTeamManager()->getTeam($playerObject);
 <details>
 <summary>Adding to a team</summary>
 <br>
+
 ```php
 $team->addPlayer($player);
 ```
@@ -226,6 +231,7 @@ $team->addPlayer($player);
 <details>
 <summary>Removing from team</summary>
 <br>
+
 ```php
 $team->removePlayer($player);
 ```
