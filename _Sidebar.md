@@ -3,13 +3,13 @@
 ## Getting Started
 - [Introduction](https://github.com/r3pt1s/libGame/wiki/Introduction)
 
-## The actual Game
-- [Arena](https://github.com/r3pt1s/libGame/wiki/Arena)
-- [Games](https://github.com/r3pt1s/libGame/wiki/Games)
-  - Game Class
-  - Game Creation
-  - Game Listener
-  - Game Storage
-  - Game States
-  - Game Tick
-  - Teams
+## [Arena](https://github.com/r3pt1s/libGame/wiki/Arena)
+
+## The Game
+- [Game Class](https://github.com/r3pt1s/libGame/wiki/GameClass)
+- [Game Creation](https://github.com/r3pt1s/libGame/wiki/GameCreation)
+- [Game Listener](https://github.com/r3pt1s/libGame/wiki/GameListener)
+- [Game Storage](https://github.com/r3pt1s/libGame/wiki/GameStorage)
+- [Game States](https://github.com/r3pt1s/libGame/wiki/GameStates)
+- [Game Tick](https://github.com/r3pt1s/libGame/wiki/GameTick)
+- [Teams](https://github.com/r3pt1s/libGame/wiki/Teams)
